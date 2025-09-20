@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Home Page</title>
+     <style>
+          * {
+               margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+          }
+
+          html,body {
+               width: 100%;
+               height: 100vh;
+               background-color: darkblue;
+               color: white;
+               font-size: 19px;
+               text-align: center;
+          }
+          
+          nav {
+               width: 100%;
+               background-color: brown;
+               height: 10%;
+               display: flex;
+               align-items: center;
+               position: fixed;
+               margin-top: -2%;
+          }
+
+          nav>ul {
+               margin: auto;
+               display: flex;
+               align-items: center;
+               justify-content: center;
+               gap: 25%;
+          }
+
+          nav>ul>a {
+               color: white;
+               text-decoration: none;
+               padding-left: 7%;
+               padding-right: 7%;
+               padding-top: 2%;
+               padding-bottom: 2%;
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               border-radius: 10px;
+
+          }
+
+          nav>ul>a>li {
+               list-style: none;
+          }
+
+          nav>ul>a:hover {
+               transition: .4s;
+               background-color: black;
+               outline: 3px solid gold;
+               box-shadow: 0 0 100px gold;
+          }
+
+          nav>ul>a:not(:hover) {
+               transition: .4s;
+               background-color: none;
+               border: none;
+               box-shadow: none;
+          }
+          h1{
+               padding: 10% 5% 5% 5%;
+               text-align: center;
+          }
+          p{
+               padding: 0 5%;
+               text-align: justify;
+          }
+          div>ul{
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               gap: 20px;
+               list-style: none;
+               padding: 10px 0;
+          }
+          #section-1>ul{
+               list-style: none;
+          }
+          #section-1>ul>a>li{
+               padding: 10px 15px;
+               border-radius: 10px;
+               cursor: pointer;
+               transition: .4s;
+          }
+          a{
+               text-decoration: none;
+               color: white;
+          }
+          #section-1>ul>a>li:hover{
+               
+               background-color: #421509;
+               transition: .4s;
+               outline: 4px solid gold;
+               box-shadow: 0 0 50px gold;
+          }
+          #section-1>ul>a>li:hover #sec-link{
+               border-radius: 10px;
+               transition: .4s;
+               color: gold;
+          }
+          .section-lists{
+               display: flex;
+               padding: 20px;
+               margin-top: 2%;
+               border-radius: 10px;
+               justify-content: space-between;
+               /* align-items: center; */
+          }
+           #section-2>ul{
+               list-style: none;
+          }
+          #section-2>ul>a>li{
+               padding: 10px 15px;
+               border-radius: 10px;
+               cursor: pointer;
+               transition: .4s;
+          }
+          #section-2>ul>a>li:hover{
+               
+               background-color: #421509;
+               transition: .4s;
+               outline: 4px solid gold;
+               box-shadow: 0 0 50px gold;
+          }
+          #section-2>ul>a>li:hover #sec-link{
+               border-radius: 10px;
+               transition: .4s;
+               color: gold;
+          }
+           #section-3>ul{
+               list-style: none;
+          }
+          #section-3>ul>a>li{
+               padding: 10px 15px;
+               border-radius: 10px;
+               cursor: pointer;
+               transition: .4s;
+          }
+          #section-3>ul>a>li:hover{
+               
+               background-color: #421509;
+               transition: .4s;
+               outline: 4px solid gold;
+               box-shadow: 0 0 50px gold;
+          }
+          #section-3>ul>a>li:hover #sec-link{
+               border-radius: 10px;
+               transition: .4s;
+               color: gold;
+          }
+           #section-4>ul{
+               list-style: none;
+          }
+          #section-4>ul>a>li{
+               padding: 10px 15px;
+               border-radius: 10px;
+               cursor: pointer;
+               transition: .4s;
+          }
+          #section-4>ul>a>li:hover{
+               
+               background-color: #421509;
+               transition: .4s;
+               outline: 4px solid gold;
+               box-shadow: 0 0 50px gold;
+          }
+          #section-4>ul>a>li:hover #sec-link{
+               border-radius: 10px;
+               transition: .4s;
+               color: gold;
+          }
+           #section-5>ul{
+               list-style: none;
+          }
+          #section-5>ul>a>li{
+               padding: 10px 15px;
+               border-radius: 10px;
+               cursor: pointer;
+               transition: .4s;
+          }
+          #section-5>ul>a>li:hover{
+               
+               background-color: #421509;
+               transition: .4s;
+               outline: 4px solid gold;
+               box-shadow: 0 0 50px gold;
+          }
+          #section-5>ul>a>li:hover #sec-link{
+               border-radius: 10px;
+               transition: .4s;
+               color: gold;
+          }
+     </style>
+</head>
+<body>
+     <!-- Navbar -->
+     <nav>
+          <ul>
+               <a href="#">
+                    <li>Home</li>
+               </a>
+               <a href="./About.html">
+                    <li>About</li>
+               </a>
+               <a href="./Gallery/Contact/Contact.html">
+                    <li>Contact</li>
+               </a>
+               <a href="./Gallery/Gallery.html">
+                    <li>Gallery</li>
+               </a>
+               <a href="./Login.html">
+                    <li>Login</li>
+               </a>
+          </ul>
+     </nav>
+     <!-- Links for the sections of same & another page -->
+     <!-- Linking for the same page -->
+     <section class="section-lists">
+          <section id="section-1">
+               <h1>Link of Same Pages</h1>
+          <ul>
+               <a href="#section1" id="sec-link"><li>Section 1</li></a>
+               <a href="#section2" id="sec-link"><li>Section 2</li></a>
+               <a href="#section3" id="sec-link"><li>Section 3</li></a>
+               <a href="#section4" id="sec-link"><li>Section 4</li></a>
+               <a href="#section5" id="sec-link"><li>Section 5</li></a>
+          </ul>
+          </section>
+          <!-- Linking for the another pages -->
+          <section id="section-2">
+               <h1 style="padding: 6.9%;">Links of About Pages</h1>
+          <ul>
+               <a href="./About.html#section1" id="sec-link"><li>Section 1</li></a>
+               <a href="./About.html#section2" id="sec-link"><li>Section 2</li></a>
+               <a href="./About.html#section3" id="sec-link"><li>Section 3</li></a>
+               <a href="./About.html#section4" id="sec-link"><li>Section 4</li></a>
+               <a href="./About.html#section5" id="sec-link"><li>Section 5</li></a>
+          </ul>
+          </section>
+          <section id="section-3">
+               <h1 style="padding: 6.5%;">Link of Contact Pages</h1>
+          <ul>
+               <a href="./Gallery/Contact/Contact.html#section1" id="sec-link"><li>Section 1</li></a>
+               <a href="./Gallery/Contact/Contact.html#section2" id="sec-link"><li>Section 2</li></a>
+               <a href="./Gallery/Contact/Contact.html#section3" id="sec-link"><li>Section 3</li></a>
+               <a href="./Gallery/Contact/Contact.html#section4" id="sec-link"><li>Section 4</li></a>
+               <a href="./Gallery/Contact/Contact.html#section5" id="sec-link"><li>Section 5</li></a>
+          </ul>
+          </section>
+          <section id="section-4">
+               <h1 style="padding: 6.6%;">Links of Gallery Pages</h1>
+          <ul>
+               <a href="./Gallery/Gallery.html#section1" id="sec-link"><li>Section 1</li></a>
+               <a href="./Gallery/Gallery.html#section2" id="sec-link"><li>Section 2</li></a>
+               <a href="./Gallery/Gallery.html#section3" id="sec-link"><li>Section 3</li></a>
+               <a href="./Gallery/Gallery.html#section4" id="sec-link"><li>Section 4</li></a>
+               <a href="./Gallery/Gallery.html#section5" id="sec-link"><li>Section 5</li></a>
+          </ul>
+          </section>
+          <section id="section-5">
+               <h1 style="padding: 6.6%;">Links of Login Pages</h1>
+          <ul>
+               <a href="./Login.html#section1" id="sec-link"><li>Section 1</li></a>
+               <a href="./Login.html#section2" id="sec-link"><li>Section 2</li></a>
+               <a href="./Login.html#section3" id="sec-link"><li>Section 3</li></a>
+               <a href="./Login.html#section4" id="sec-link"><li>Section 4</li></a>
+               <a href="./Login.html#section5" id="sec-link"><li>Section 5</li></a>
+          </ul>
+          </section>
+     </section>
+     <!-- Code For same page section links -->
+     <!-- Section 1 Code -->
+     <section id="section1">
+          <h1>Welcome to Home Page Section 1</h1>
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus ut eligendi illum quos numquam, eaque
+               sapiente, asperiores explicabo ad, nostrum amet dolorem quibusdam consequuntur possimus nisi commodi esse
+               quam ullam?
+               Magnam tempora quibusdam dolore incidunt magni quas dolorum veritatis modi natus, pariatur ut tenetur
+               aperiam libero ipsam optio explicabo deleniti. Neque praesentium odit natus incidunt tempore provident
+               officia voluptate eos.
+               Accusantium numquam dolor omnis corporis incidunt reprehenderit voluptate, quod quae aliquam, aperiam
+               tempore vero blanditiis quasi eveniet explicabo maiores doloremque ut architecto voluptatem eaque eius
+               laudantium inventore repellat iusto? Inventore.
+               Quia animi vitae dolor repudiandae dolorum et nemo placeat excepturi, doloribus molestiae modi quod neque
+               sunt veniam unde, qui temporibus explicabo voluptatum natus aspernatur? Dolorum ipsa rerum aliquam
+               maiores quisquam!
+               Velit veniam fuga asperiores aperiam aut? Laboriosam hic perspiciatis quaerat ad voluptates corporis
+               consequatur veritatis pariatur doloremque autem nisi dignissimos nulla animi cumque nesciunt error, iste
+               sed in. Eius, modi.</p>
+     </section>
+     <!-- Section 2 Code -->
+     <section id="section2">
+          <h1>Welcome to Home Page Section 2</h1>
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus ut eligendi illum quos numquam, eaque
+               sapiente, asperiores explicabo ad, nostrum amet dolorem quibusdam consequuntur possimus nisi commodi esse
+               quam ullam?
+               Magnam tempora quibusdam dolore incidunt magni quas dolorum veritatis modi natus, pariatur ut tenetur
+               aperiam libero ipsam optio explicabo deleniti. Neque praesentium odit natus incidunt tempore provident
+               officia voluptate eos.
+               Accusantium numquam dolor omnis corporis incidunt reprehenderit voluptate, quod quae aliquam, aperiam
+               tempore vero blanditiis quasi eveniet explicabo maiores doloremque ut architecto voluptatem eaque eius
+               laudantium inventore repellat iusto? Inventore.
+               Quia animi vitae dolor repudiandae dolorum et nemo placeat excepturi, doloribus molestiae modi quod neque
+               sunt veniam unde, qui temporibus explicabo voluptatum natus aspernatur? Dolorum ipsa rerum aliquam
+               maiores quisquam!
+               Velit veniam fuga asperiores aperiam aut? Laboriosam hic perspiciatis quaerat ad voluptates corporis
+               consequatur veritatis pariatur doloremque autem nisi dignissimos nulla animi cumque nesciunt error, iste
+               sed in. Eius, modi.</p>
+     </section>
+     <!-- Section 3 Code -->
+     <section id="section3">
+          <h1>Welcome to Home Page Section 3</h1>
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus ut eligendi illum quos numquam, eaque
+               sapiente, asperiores explicabo ad, nostrum amet dolorem quibusdam consequuntur possimus nisi commodi esse
+               quam ullam?
+               Magnam tempora quibusdam dolore incidunt magni quas dolorum veritatis modi natus, pariatur ut tenetur
+               aperiam libero ipsam optio explicabo deleniti. Neque praesentium odit natus incidunt tempore provident
+               officia voluptate eos.
+               Accusantium numquam dolor omnis corporis incidunt reprehenderit voluptate, quod quae aliquam, aperiam
+               tempore vero blanditiis quasi eveniet explicabo maiores doloremque ut architecto voluptatem eaque eius
+               laudantium inventore repellat iusto? Inventore.
+               Quia animi vitae dolor repudiandae dolorum et nemo placeat excepturi, doloribus molestiae modi quod neque
+               sunt veniam unde, qui temporibus explicabo voluptatum natus aspernatur? Dolorum ipsa rerum aliquam
+               maiores quisquam!
+               Velit veniam fuga asperiores aperiam aut? Laboriosam hic perspiciatis quaerat ad voluptates corporis
+               consequatur veritatis pariatur doloremque autem nisi dignissimos nulla animi cumque nesciunt error, iste
+               sed in. Eius, modi.</p>
+     </section>
+     <!-- Section 4 Code -->
+     <section id="section4">
+          <h1>Welcome to Home Page Section 4</h1>
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus ut eligendi illum quos numquam, eaque
+               sapiente, asperiores explicabo ad, nostrum amet dolorem quibusdam consequuntur possimus nisi commodi esse
+               quam ullam?
+               Magnam tempora quibusdam dolore incidunt magni quas dolorum veritatis modi natus, pariatur ut tenetur
+               aperiam libero ipsam optio explicabo deleniti. Neque praesentium odit natus incidunt tempore provident
+               officia voluptate eos.
+               Accusantium numquam dolor omnis corporis incidunt reprehenderit voluptate, quod quae aliquam, aperiam
+               tempore vero blanditiis quasi eveniet explicabo maiores doloremque ut architecto voluptatem eaque eius
+               laudantium inventore repellat iusto? Inventore.
+               Quia animi vitae dolor repudiandae dolorum et nemo placeat excepturi, doloribus molestiae modi quod neque
+               sunt veniam unde, qui temporibus explicabo voluptatum natus aspernatur? Dolorum ipsa rerum aliquam
+               maiores quisquam!
+               Velit veniam fuga asperiores aperiam aut? Laboriosam hic perspiciatis quaerat ad voluptates corporis
+               consequatur veritatis pariatur doloremque autem nisi dignissimos nulla animi cumque nesciunt error, iste
+               sed in. Eius, modi.</p>
+     </section>
+     <!-- Section 5 Code -->
+     <section id="section5">
+          <h1>Welcome to Home Page Section 5</h1>
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus ut eligendi illum quos numquam, eaque
+               sapiente, asperiores explicabo ad, nostrum amet dolorem quibusdam consequuntur possimus nisi commodi esse
+               quam ullam?
+               Magnam tempora quibusdam dolore incidunt magni quas dolorum veritatis modi natus, pariatur ut tenetur
+               aperiam libero ipsam optio explicabo deleniti. Neque praesentium odit natus incidunt tempore provident
+               officia voluptate eos.
+               Accusantium numquam dolor omnis corporis incidunt reprehenderit voluptate, quod quae aliquam, aperiam
+               tempore vero blanditiis quasi eveniet explicabo maiores doloremque ut architecto voluptatem eaque eius
+               laudantium inventore repellat iusto? Inventore.
+               Quia animi vitae dolor repudiandae dolorum et nemo placeat excepturi, doloribus molestiae modi quod neque
+               sunt veniam unde, qui temporibus explicabo voluptatum natus aspernatur? Dolorum ipsa rerum aliquam
+               maiores quisquam!
+               Velit veniam fuga asperiores aperiam aut? Laboriosam hic perspiciatis quaerat ad voluptates corporis
+               consequatur veritatis pariatur doloremque autem nisi dignissimos nulla animi cumque nesciunt error, iste
+               sed in. Eius, modi.</p>
+     </section>
+</body>
+</html>
